@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let password = "";
+let dans = 0;
+
+while (password != "123") {
+    password = prompt("Passwordoo hiine uu");
+
+    if (password == "") {
+        alert("Aldaa");
+    } else if (password != "123") {
+        alert("Buruu password");
+    }
+}
+
+while (true) {
+    let songolt = prompt("1.orlogo, 2.zarlaga, 3.uldegdel, 4.garah");
+
+    if (songolt == " ") {
+        alert("aldaa");
+    } else if (songolt == 1) {
+        let mungundun = parseInt(prompt("Oruulah dun"));
+        if (isNaN(mungundun) || mungundun <= 0) {
+            alert("aldaa");
+        } else {
+            dans += mungundun;
+        }
+    } else if (songolt == 2) {
+        let mungundun = parseInt(prompt("Gargah dun"));
+        if (isNaN(mungundun) || mungundun <= 0 || dans < mungundun + 100) {
+            alert("aldaa");
+        } else {
+            dans -= mungundun + 100;
+        }
+    } else if (songolt == 3) {
+        alert("Ulgedel: " + dans);
+    } else if (songolt == 4) {
+        break;
+    }
+}
+    </script>
+</body>
+</html>
